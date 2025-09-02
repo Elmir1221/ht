@@ -1,0 +1,963 @@
+Əlbəttə! Sizin göndərdiyiniz şəkilə əsasən, bu səhifə sadə bir veb səhifənin "hero section" (baş hissə) dizaynıdır. HTML və CSS ilə eyni dizaynı yaratmaq üçün aşağıdakı kodları istifadə edə bilərsiniz.
+
+✅ HTML (index.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ModernUI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">ModernUI</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Elevate Your Web Experience</h1>
+    <p>Create modern, fast, and responsive websites with ease.</p>
+    <a href="#" class="btn">Explore Services</a>
+  </section>
+
+</body>
+</html>
+
+🎨 CSS (style.css)
+/* Reset və əsas stillər */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #222;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #3a8dde, #8a3dff);
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #ff9800;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e68900;
+}
+
+🛠️ Necə istifadə etməli?
+
+index.html adlı fayl yaradın və HTML kodunu ora əlavə edin.
+
+style.css adlı bir fayl yaradın və CSS kodlarını ora yerləşdirin.
+
+HTML faylınızda <link rel="stylesheet" href="style.css" /> sətrinin olduğuna əmin olun.
+
+Əgər bu dizaynı əlavə funksiyalarla (mobil uyğunluğu, animasiyalar, dark mode və s.) təkmilləşdirmək istəyirsinizsə, mənə bildirin — kömək edim.
+
+You said:
+bu nedi?
+ChatGPT said:
+
+Gözəl sual! Gəlin addım-addım izah edim ki, bu görüntü və ona uyğun HTML/CSS kodları nədir və nəyə yarayır.
+
+📷 Bu şəkil nədir?
+
+Bu, bir veb saytın əsas səhifəsinin yuxarı hissəsidir (adətən buna "hero section" deyilir). Bu hissə istifadəçilərin sayta daxil olduqda ilk gördüyü hissədir və əsas mesajı verir.
+
+💡 Şəkildə nələr var?
+
+Yuxarı naviqasiya menyusu (navbar):
+
+Sol tərəfdə "ModernUI" loqosu.
+
+Sağda isə: Home, Services, About, Contact linkləri.
+
+Orta hissə (Hero Section):
+
+Böyük başlıq: "Elevate Your Web Experience"
+
+Kiçik açıqlama mətni: "Create modern, fast, and responsive websites with ease."
+
+Portağal rəngli düymə: "Explore Services"
+
+🧑‍💻 HTML və CSS nə üçündür?
+
+Bu görüntünü kodla yaratmaq üçün HTML və CSS istifadə olunur.
+
+Dil	İzahı
+HTML	Saytın strukturudur. (Mətnlər, düymələr, linklər və s.)
+CSS	Saytın dizaynını təyin edir. (rənglər, fontlar, boşluqlar və s.)
+🔧 Bu kodlar nə işə yarayır?
+
+Göndərdiyim HTML və CSS kodlarını brauzerdə açsan, şəkildəki ilə eyni dizaynı görəcəksən.
+
+🎯 Kimlər üçündür?
+
+Bu tip dizayn və kodlar:
+
+Web dizaynerlər,
+
+Frontend developer-lər,
+
+Tələbələr (veb proqramlaşdırma öyrənənlər),
+
+Və ya şəxsi sayt düzəltmək istəyənlər üçün faydalıdır.
+
+Əgər sənə bu kodları necə işlətmək, HTML/CSS-i necə öyrənmək və ya nəyisə sadələşdirmək lazımdırsa — mən burdayam kömək üçün.
+
+İstəyirsənsə:
+
+Bu səhifəyə daha hissələr əlavə edə bilərik.
+
+Mobil versiyasını hazırlaya bilərik.
+
+Və ya bu kodları birbaşa ZIP faylı kimi sənə göndərə bilərəm.
+
+Necə davam edək?
+
+You said:
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+bu nedi?
+ChatGPT said:
+
+Çox gözəl sual! Bu yazdığın hissə CSS-də çox istifadə olunan bir parça koddur. Gəlin sadə və aydın şəkildə izah edim:
+
+🔍 Bu nədir?
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+Bu universal reset (ümumi sıfırlama) adlanır. Gəlin sətir-sətir izah edim:
+
+1. * — Ulduz simvolu nə deməkdir?
+
+Bu bütün HTML elementlərinə aid olur.
+
+Yəni div, h1, p, button, body, html, img — nə varsa hamısına bu stil tətbiq edilir.
+
+2. margin: 0;
+
+Margin = bir elementin ətrafındakı boşluq.
+
+margin: 0 deməkdir ki, bütün elementlərin ətrafındakı boşluqlar sıfırlansın.
+
+💡 Əks halda, brauzerlər bəzi elementlərə default margin verir (məsələn, h1, p, ul və s.).
+
+3. padding: 0;
+
+Padding = bir elementin içindəki kontentin kənar boşluğu.
+
+padding: 0 ilə bütün elementlərin içindəki boşluqlar da sıfırlanır.
+
+4. box-sizing: border-box;
+
+Bu bir az texniki məsələdir, amma sadə şəkildə belə izah edə bilərik:
+
+Normalda (content-box):
+elementin ölçüsü = content (məzmun) + padding + border
+
+border-box istifadə edəndə:
+elementin ölçüsü = padding və border daxildə sayılır
+
+
+✅ Bu, ölçü hesablamalarını sadələşdirir və daha nəzarət edilə bilən layout (tərtibat) verir.
+
+🎯 Niyə istifadə olunur?
+
+Bu kod:
+
+Brauzerlərin default stil boşluqlarını sıfırlamaq üçün.
+
+Layout-da sürpriz boşluqlar və ölçü problemlərinin qarşısını almaq üçün.
+
+🧠 Sadə dillə:
+
+"Saytımda nə varsa, hamısının boşluqlarını sıfırla, və ölçüləri hesablamaq üçün sərhədləri və iç boşluqları daxil elə."
+
+Əgər istəyirsənsə, bu universal reset-in daha geniş versiyasını da göstərə bilərəm. İrəlidə layihələrində mütləq işinə yarayacaq.
+
+Davam edək?
+
+You said:
+nav a:hover {
+  text-decoration: underline;
+}
+ChatGPT said:
+
+Super! İndi baxaq bu CSS kodu nə işə yarayır:
+
+🔍 Bu nədir?
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+Bu, naviqasiya menyusundakı linklərə hover (üzərinə mouse gətiriləndə) effekti verir.
+
+🔍 Sətir-sətir izah:
+🔹 nav a
+
+Bu deməkdir:
+
+nav elementinin içindəki bütün a (link) elementlərinə aid olsun.
+
+🔹 :hover
+
+Bu bir pseudo-class-dır, yəni:
+
+İstifadəçi siçanı (mouse) həmin linkin üzərinə gətirəndə bu stil işə düşəcək.
+
+🔹 text-decoration: underline;
+
+Bu, linkin altına xətt çəkir (underline edir).
+
+💡 Nəticə:
+
+Saytdakı menyudakı linklərin üzərinə siçan gəldikdə, altından xətt çəkiləcək.
+
+💻 Məsələn:
+
+HTML:
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+</nav>
+
+
+CSS:
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+🔁 Nəticə: İstifadəçi Home və ya About üzərinə gəldikdə, altından xətt çıxacaq.
+
+🎯 Niyə vacibdir?
+
+Bu, istifadəçi interaksiyası üçün vacibdir.
+
+İstifadəçiyə "bu kliklənə bilən bir linkdir" mesajı verir.
+
+Əgər istəyirsənsə, hover effekti üçün başqa şeylər də edə bilərik:
+
+Rəng dəyişdirmək
+
+Arxa fon əlavə etmək
+
+Smooth animasiya vermək
+
+İstəyirsənsə, bir neçə fərqli hover nümunəsi də göstərə bilərəm. Davam edək?
+
+You said:
+bunuda eyni terzde hazirla
+ChatGPT said:
+
+Əla! Göndərdiyin şəkil sadə bir HTML layout-dur. Gəlin bu görünüşü HTML və CSS ilə eyni tərzdə sıfırdan yaradaq:
+
+🔹 Layout-un əsas hissələri:
+
+Başlıq (Header) — Title yazısı mərkəzdə.
+
+Sol menyu (Sidebar) — Linklər: Home, Learn HTML, About Us.
+
+Əsas kontent (Main Content) — "Home" başlığı və mətn.
+
+Footer — aşağıda mavi rəngli sahə.
+
+✅ HTML (index.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <header>
+      <h1>Title</h1>
+    </header>
+
+    <div class="main-content">
+      <nav class="sidebar">
+        <a href="#">Home</a>
+        <a href="#">Learn HTML</a>
+        <a href="#">About Us</a>
+      </nav>
+
+      <section class="content">
+        <h2>Home</h2>
+        <p>This is a home page.</p>
+      </section>
+    </div>
+
+    <footer>
+      Footer
+    </footer>
+
+  </div>
+
+</body>
+</html>
+
+🎨 CSS (style.css)
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #add8e6;
+  text-align: center;
+  padding: 30px 0;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Main content layout */
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  margin-bottom: 10px;
+  color: blue;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  background-color: #eee;
+  padding: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #add8e6;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+📁 Fayl quruluşu belə olmalıdır:
+project-folder/
+│
+├── index.html
+└── style.css
+
+🖥️ Nəticə:
+
+Bu kodları işlədikdə, göndərdiyin şəkildəki dizayn brauzerdə eyni şəkildə görünəcək.
+
+İstəyirsənsə bu layout-u:
+
+Mobil uyğun edə bilərik
+
+Rəngləri dəyişə bilərik
+
+Linklərə səhifə keçidləri əlavə edə bilərik
+
+Davam edək?
+
+You said:
+ne nedir aciqla inid
+ChatGPT said:
+
+Əlbəttə! İndi sənə yazdığım HTML və CSS kodlarındakı hər şeyin nə olduğunu və hansı işi gördüyünü sətir-sətir və sadə dildə izah edəcəyəm.
+
+🔹 HTML Faylı: index.html
+<!DOCTYPE html>
+
+
+➡ Sənədin HTML5 formatında olduğunu bildirir.
+
+<html lang="en">
+
+
+➡ HTML sənədinin başladığını göstərir. lang="en" isə səhifənin dili İngiliscədir.
+
+<head> ... </head>
+
+
+➡ Burada səhifənin başlıq məlumatları yerləşir. Məsələn:
+
+meta charset — yazı formatını müəyyən edir.
+
+title — brauzer tabında görsənən ad.
+
+link rel="stylesheet" — CSS faylını əlavə edir.
+
+<body> ... </body>
+
+
+➡ Saytın görünən hissələri bu bölmədə yerləşir (məzmun, dizayn və s.).
+
+🧱 Struktur: HTML içindəki hissələr
+<div class="container">
+
+
+➡ Bütün səhifəni içində saxlayan bir "qutu" (container).
+
+🔵 1. header — Başlıq hissəsi
+<header>
+  <h1>Title</h1>
+</header>
+
+
+➡ Səhifənin yuxarısındakı böyük başlıq. Mavi fonda Title yazısı var.
+
+🟠 2. div class="main-content" — Əsas hissə (iki sütunlu quruluş)
+<div class="main-content">
+
+
+➡ İçində həm sol menyu, həm də əsas mətn var.
+
+🔹 nav class="sidebar" — Sol menyu
+<nav class="sidebar">
+  <a href="#">Home</a>
+  <a href="#">Learn HTML</a>
+  <a href="#">About Us</a>
+</nav>
+
+You said:
+son taskdaki css i aciqla
+ChatGPT said:
+
+Əla! İndi sənə son paylaşdığım CSS kodunu sətir-sətir və hissə-hissə izah edim ki, nə nədir və nə iş görür, tam aydın olsun.
+
+✅ Ümumi CSS Açıqlaması
+🔹 1. Reset hissəsi
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+Bu hissə bütün HTML elementləri üçün:
+
+margin və padding-i sıfırlayır (yəni boşluq qalmır),
+
+box-sizing: border-box deyir ki, elementin ölçüsünə padding və border daxildir.
+
+➡️ Nəticə: Tərtibatda gözlənilməz boşluqlar və ölçü səhvləri olmur.
+
+🔹 2. Body hissəsi
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+
+font-family — səhifədəki yazı fontunu təyin edir (Arial).
+
+background-color — səhifənin ümumi arxa fonunu ağ edir.
+
+🔹 3. Container (ümumi qutu)
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+display: flex — konteyneri flexbox olaraq göstərir.
+
+flex-direction: column — uşaq elementlər (header, main, footer) üst-üstə düzüləcək.
+
+min-height: 100vh — səhifə ən az 100% ekran hündürlüyündə olacaq.
+
+🔹 4. Header (başlıq hissəsi)
+header {
+  background-color: #add8e6;
+  text-align: center;
+  padding: 30px 0;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+background-color: #add8e6 — açıq mavi fon.
+
+text-align: center — yazını ortalayır.
+
+padding: 30px 0 — yuxarı və aşağı 30px boşluq verir.
+
+color: white — yazı ağ rəngdədir.
+
+font-size və font-weight — yazı böyük və qalın görünür.
+
+🔹 5. Main-content (sidebar + content hissəsi)
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+
+display: flex — içindəki elementləri (sidebar və content) yan-yana düzür.
+
+flex: 1 — bu hissə yerdə qalan boşluğu tutur (esnek davranır).
+
+🔹 6. Sidebar (sol menyu)
+.sidebar {
+  width: 200px;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+
+width: 200px — sabit eni var.
+
+background-color — açıq boz fon.
+
+padding: 20px — içəri boşluq (linklə div kənarı arasında məsafə).
+
+Linklər üçün:
+.sidebar a {
+  display: block;
+  margin-bottom: 10px;
+  color: blue;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+
+display: block — hər link yeni sətirdə olur.
+
+margin-bottom: 10px — linklər arası boşluq.
+
+color: blue — mavi rəngli link.
+
+text-decoration: none — altından xətt silinir.
+
+:hover — üzərinə mouse gəldikdə underline (xətt) əlavə olunur.
+
+🔹 7. Content (əsas hissə)
+.content {
+  flex: 1;
+  background-color: #eee;
+  padding: 20px;
+}
+
+
+flex: 1 — sidebar-dan qalan boşluğu tutur.
+
+background-color: #eee — açıq boz fon.
+
+padding: 20px — iç boşluq (yazı ilə div kənarı arasında məsafə).
+
+🔹 8. Footer (aşağı hissə)
+footer {
+  background-color: #add8e6;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+
+background-color — açıq mavi fon.
+
+text-align: center — yazı ortalanır.
+
+padding: 20px — iç boşluq.
+
+color: white — yazı ağ rəngdədir.
+
+📌 Yekun:
+
+Bu CSS kodları ilə sadə və aydın bir veb səhifə layout-u yaranır:
+
+Başlıq yuxarıda
+
+Menyu solda
+
+Kontent sağda
+
+Footer altda
+
+İndi bu dizayna əlavə etmək istəyirsənsə (rəng, hover effekti, media query və s.) deyə bilərsən. Və ya bu kodları sənə zip faylı kimi də verə bilərəm.
+
+İstəyinə uyğun kömək edim?
+
+You said:
+bunuda css htmlini yaz sonra cssde neyi niye yazdin aciqla
+ChatGPT said:
+
+Əla, göndərdiyin şəkil daha kompleks bir web layout-dur. Burada aşağıdakı hissələr var:
+
+📌 Struktur:
+
+Header – başlıq yazısı (orta hissədə).
+
+Navigation bar – HOME, OUR TEAM, PROJECTS, CONTACT və axtarış qutusu.
+
+Main content – məqalə və alt başlıqlar.
+
+Sidebar (sağda) – "Related" başlığı və əlaqəli linklər.
+
+Footer – ən aşağıda.
+
+✅ HTML + CSS Kodları
+📄 index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Styled Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Header</h1>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">OUR TEAM</a></li>
+      <li><a href="#">PROJECTS</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+    <form class="search">
+      <input type="text" placeholder="Search query">
+      <button type="submit">Go!</button>
+    </form>
+  </nav>
+
+  <div class="container">
+    <main>
+      <h2>Article heading</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+
+      <h3>subsection</h3>
+      <p>Donec ut libero sed accumsan...</p>
+
+      <p>Pelentesque auctor nisi id magna...</p>
+
+      <h3>Another subsection</h3>
+      <p>Donec viverra mi quis quam pulvinar...</p>
+    </main>
+
+    <aside>
+      <h3>Related</h3>
+      <ul>
+        <li><a href="#">Oh I do like to be beside the seaside</a></li>
+        <li><a href="#">Oh I do like to be beside the sea</a></li>
+        <li><a href="#">Although in the North of England</a></li>
+        <li><a href="#">It never stops raining</a></li>
+        <li><a href="#">Oh well...</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p>©Copyright 2050 by nobody. All rights reversed.</p>
+  </footer>
+
+</body>
+</html>
+
+🎨 style.css
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: sans-serif;
+  background-color: #aaa;
+}
+
+/* Header */
+header {
+  background-color: transparent;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-family: cursive;
+  font-size: 3rem;
+  text-shadow: 2px 2px 3px #333;
+  color: white;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: hotpink;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.search input {
+  padding: 5px;
+}
+
+.search button {
+  padding: 5px 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Main Layout */
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  background-color: white;
+}
+
+/* Main Content */
+main {
+  flex: 3;
+  padding: 20px;
+}
+
+main h2, main h3 {
+  font-family: cursive;
+}
+
+main h2 {
+  font-size: 2rem;
+}
+
+main h3 {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* Sidebar */
+aside {
+  flex: 1;
+  background-color: violet;
+  padding: 20px;
+}
+
+aside h3 {
+  font-family: cursive;
+  font-size: 1.8rem;
+}
+
+aside ul {
+  list-style-type: disc;
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+aside a {
+  color: blue;
+  text-decoration: none;
+}
+
+aside a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+🧠 CSS-də nəyi niyə yazdıq?
+🔹 * { margin: 0; padding: 0; box-sizing: border-box; }
+
+Default boşluqları silir və qutuların ölçüsünü daha düzgün hesablamaq üçün border-box istifadə olunur.
+
+🔹 body
+font-family: sans-serif;
+background-color: #aaa;
+
+
+Yazan font sans-serif, fon isə boz. Çünki əsas məzmunun ağ görünməsi üçün fonun fərqli olması vacibdir.
+
+🔹 header və header h1
+text-align: center;
+font-family: cursive;
+text-shadow: 2px 2px 3px #333;
+
+
+Başlıq ortada yerləşir, fərqli bir font (cursive) və kölgə effekti ilə vurğulanıb.
+
+🔹 .navbar
+display: flex;
+justify-content: space-between;
+
+
+Naviqasiya barını düz xətt üzrə yan-yana düzür (sol linklər, sağda axtarış).
+
+🔹 .navbar ul
+display: flex;
+gap: 30px;
+
+
+Linkləri yan-yana düzür və aralarında boşluq verir.
+
+🔹 .search input və button
+
+Axtarış qutusuna və düyməyə stil verilir. button qara fon, ağ yazı ilə kontrast yaradıb.
+
+🔹 .container
+display: flex;
+max-width: 1000px;
+margin: 20px auto;
+
+
+Ana məzmun və sidebar-ı yan-yana düzür. Mərkəzləşdirilmiş və maksimum eni var.
+
+🔹 main və aside
+
+main → 3 hissə yer tutur (əsas kontent).
+
+aside → 1 hissə yer tutur (sidebar).
+
+asidedə violet fon verilib, linklər mavi rəngdədir.
+
+🔹 footer
+
+Ağ rəngli, mərkəzli yazı ilə saytı tamamlayır.
+
+✅ Nəticə:
+
+Bu kodlarla:
+
+Rəngarəng, balanslı və funksional bir web layout yaranır.
+
+Veb səhifədə kontent əsas yerə qoyulur, sidebar isə əlavə məlumat verir.
+
+Header və navbar da fərqli şəkildə dizayn olunub.
+
+İstəsən:
+
+Mobil uyğun versiya əlavə edə bilərik (responsive).
+
+Hover animasiyalar, font dəyişiklikləri, və ya tünd/light rejimi də əlavə edə bilərik.
+
+Davam edək? ✨
